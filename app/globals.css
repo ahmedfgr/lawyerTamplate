@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand-blue: #0d1b3e;
+    /* Navy Blue for Law Firm */
+    --color-brand-gold: #c5a021;
+    /* Professional Gold */
+    --color-brand-white: #ffffff;
+    --color-brand-gray: #f8f9fa;
+
+    --font-tajawal: "Tajawal", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #ffffff;
+    --foreground: #0d1b3e;
+    --text-hero: #0d1b3e;
+}
+
+.dark {
+    --background: #0d1b3e;
+    --foreground: #c5a021;
+    /* Gold in Dark mode as requested */
+    --text-hero: #c5a021;
+
+    /* Header heights for spacing */
+    --header-height: 96px;
+    --header-height-scrolled: 76px;
+}
+
+.light {
+    --background: #fdfaf5;
+    /* Off White */
+    --foreground: #0d1b3e;
+    --text-hero: #c5a021;
+    /* Gold in Light mode too as requested? User said "With Gold" */
+}
+
+@layer base {
+    body {
+        background-color: var(--background);
+        color: var(--foreground);
+        font-family: var(--font-tajawal);
+        @apply antialiased transition-colors duration-300;
+    }
+}
+
+@layer utilities {
+    .transition-soft {
+        @apply transition-all duration-300 ease-in-out;
+    }
+
+    .glass-effect {
+        @apply backdrop-blur-md bg-white/80;
+    }
+}
+
+/* RTL Support for Arabic */
+[dir="rtl"] {
+    text-align: right;
+}
+
+/* Scroll margin for sections to account for fixed header */
+section[id] {
+    scroll-margin-top: var(--header-height);
+}
+
+/* Custom Cursor Styles */
+* {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23D4AF37"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>'), auto;
+}
+
+a,
+button,
+[role="button"],
+label,
+select {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="%23D4AF37"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"/><circle cx="12" cy="12" r="10" fill="none" stroke="%23D4AF37" stroke-width="1.5"/></svg>'), pointer !important;
+}
+
+/* Custom Scrollbar - Light Mode */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #1a3a6e 0%, #D4AF37 100%);
+    border-radius: 10px;
+    border: 2px solid #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #D4AF37 0%, #1a3a6e 100%);
+}
+
+/* Custom Scrollbar - Dark Mode */
+.dark ::-webkit-scrollbar-track {
+    background: #0f1729;
+    border-radius: 10px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #D4AF37 0%, #1a3a6e 100%);
+    border-radius: 10px;
+    border: 2px solid #0f1729;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #1a3a6e 0%, #D4AF37 100%);
+}
+
+/* Firefox Scrollbar Support */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #D4AF37 #f1f5f9;
+}
+
+.dark * {
+    scrollbar-color: #D4AF37 #0f1729;
+}

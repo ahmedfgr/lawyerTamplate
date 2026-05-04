@@ -1,0 +1,40 @@
+{
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "مكتب المحاماة للاستشارات القانونية",
+    "image": "https://your-domain.com/logo.png",
+    "description": "مكتب محاماة رائد يقدم استشارات قانونية متكاملة في كافة المجالات القانونية بخبرة تزيد عن 15 عاماً.",
+    "@id": "https://your-domain.com",
+    "url": "https://your-domain.com",
+    "telephone": "+966500000000",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "طريق الملك فهد",
+        "addressLocality": "الرياض",
+        "postalCode": "12345",
+        "addressCountry": "SA"
+    },
+    "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 24.7136,
+        "longitude": 46.6753
+    },
+    "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+    },
+    "sameAs": [
+        "https://www.facebook.com/your-page",
+        "https://twitter.com/your-handle",
+        "https://www.linkedin.com/company/your-company"
+    ],
+    "priceRange": "$$"
+}
