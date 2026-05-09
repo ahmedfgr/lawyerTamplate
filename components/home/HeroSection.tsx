@@ -11,14 +11,14 @@ export default function HeroSection() {
     const isDark = theme === "dark";
 
     return (
-        <section className="relative min-h-[100vh] pt-[var(--header-height)] flex items-center bg-[var(--background)] transition-colors duration-500 overflow-hidden">
+        <section className="relative min-h-[100vh] pt-[var(--header-height)] flex items-center bg-[var(--background)] transition-colors duration-500 overflow-hidden py-20 lg:py-32">
             {/* Background Elements */}
             <div className="absolute inset-0 z-0">
                 {/* Fallback gradient since image generation failed */}
                 <div className="absolute inset-0 bg-gradient-to-r from-[var(--background)] via-[var(--background)]/90 to-[var(--background)]/80 z-10" />
             </div>
 
-            <div className="container mx-auto px-6 md:px-12 lg:px-24 relative z-20 pt-20 lg:pt-0">
+            <div className="container mx-auto px-6 md:px-12 lg:px-24 relative z-20 pt-24 lg:pt-12">
                 <div className="flex flex-col-reverse lg:flex-row-reverse items-center gap-12 lg:gap-20">
 
                     {/* Text Content (Left on Desktop via flex-row-reverse) */}
@@ -39,7 +39,7 @@ export default function HeroSection() {
                             transition={{ duration: 0.6, delay: 0.2 }}
                             className={`text-lg md:text-xl mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed ${isDark ? "text-white/80" : "text-brand-blue/80"}`}
                         >
-                            خبرة تمتد لأكثر من 15 عاماً في تقديم الحلول القانونية المبتكرة والدفاع عن حقوق موكلينا بكل احترافية وأمانة.
+                            خبرة في تقديم الحلول القانونية المبتكرة والدفاع عن حقوق موكلينا بكل احترافية وأمانة.
                         </motion.p>
 
                         <motion.div
@@ -56,7 +56,7 @@ export default function HeroSection() {
                                 احجز استشارة مجانية
                             </Link>
                             <Link
-                                href="/services"
+                                href="#services"
                                 className="border-2 border-brand-gold text-brand-gold px-8 py-4 rounded-lg font-bold text-lg hover:bg-brand-gold hover:text-white transition-all duration-300 transform hover:-translate-y-1"
                                 data-analytics="hero-cta-secondary"
                             >
@@ -85,6 +85,7 @@ export default function HeroSection() {
                                 src="/hero.png"
                                 alt="مكتب المحاماة - استشارات قانونية احترافية"
                                 fill
+                                sizes="(max-width: 768px) 100vw, 50vw"
                                 className="object-cover object-left"
                                 priority
                             />

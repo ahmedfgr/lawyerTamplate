@@ -69,18 +69,7 @@ section[id] {
     scroll-margin-top: var(--header-height);
 }
 
-/* Custom Cursor Styles */
-* {
-    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23D4AF37"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>'), auto;
-}
 
-a,
-button,
-[role="button"],
-label,
-select {
-    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="%23D4AF37"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6-6-6z"/><circle cx="12" cy="12" r="10" fill="none" stroke="%23D4AF37" stroke-width="1.5"/></svg>'), pointer !important;
-}
 
 /* Custom Scrollbar - Light Mode */
 ::-webkit-scrollbar {

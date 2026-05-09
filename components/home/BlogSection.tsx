@@ -101,7 +101,7 @@ export default function BlogSection() {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: index * 0.1 }}
+                            transition={{ delay: index * 0.05 }}
                             className={`group rounded-2xl overflow-hidden border transition-all duration-500 flex flex-col h-full hover:-translate-y-2 ${isDark
                                 ? "bg-gradient-to-br from-[#1a2f5f]/90 to-[#15244d]/80 border-white/10 hover:border-brand-gold/50 shadow-2xl shadow-black/40 hover:shadow-brand-gold/20"
                                 : "bg-gradient-to-br from-white to-gray-50/50 border-gray-200/60 shadow-lg hover:shadow-2xl backdrop-blur-sm"
@@ -113,7 +113,8 @@ export default function BlogSection() {
                                     src={post.image || '/placeholder.jpg'}
                                     alt={post.title}
                                     fill
-                                    className="object-cover group-hover:scale-110 transition-transform duration-700"
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                                    className="object-cover group-hover:scale-110 transition-transform duration-500"
                                 />
                                 {/* Gradient Overlay */}
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />

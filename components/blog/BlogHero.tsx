@@ -57,7 +57,7 @@ export default function BlogHero({ post }: BlogHeroProps) {
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ delay: 0.3 }}
                             className="inline-block px-3 py-1 md:px-4 md:py-1.5 rounded-full text-white text-xs md:text-sm font-bold mb-4 md:mb-6 backdrop-blur-md border border-white/20"
-                            style={{ backgroundColor: post.category.color }}
+                            style={{ backgroundColor: post.category.color } as React.CSSProperties}
                         >
                             🏷️ {post.category.name}
                         </motion.span>
